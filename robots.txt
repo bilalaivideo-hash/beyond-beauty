@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# No crawl value, and keeps form endpoints out of the index
+Disallow: /api/
+Disallow: /404.html
+
+Sitemap: https://DOMAIN/sitemap.xml
