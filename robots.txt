@@ -5,4 +5,4 @@ Allow: /
 Disallow: /api/
 Disallow: /404.html
 
-Sitemap: https://DOMAIN/sitemap.xml
+Sitemap: https://bilalaivideo-hash.github.io/beyond-beauty/sitemap.xml
